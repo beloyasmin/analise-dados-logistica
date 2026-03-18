@@ -75,7 +75,7 @@ Transformar um dashboard com falhas em uma ferramenta confiável para suporte à
 
 ---
 
-## 📷 Preview do Dashboard
+##  Preview do Dashboard
 
 ### Versão Final
 ![Dashboard Final](images/Logística.JPG)
