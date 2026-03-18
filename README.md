@@ -83,17 +83,3 @@ Transformar um dashboard com falhas em uma ferramenta confiável para suporte à
 ### Versão Original (com problemas)
 ![Dashboard Original](images/dashboard_1Parte.png)
 
----
-
-## 🔗 Como Visualizar
-
-1. Baixe o arquivo `.pbix`
-2. Abra no Power BI Desktop
-
----
-
-## 🚀 Próximos Passos
-
-- Inclusão de indicadores de SLA  
-- Análise preditiva de atrasos  
-- Integração com dados em tempo real  
